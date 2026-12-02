@@ -5,7 +5,7 @@
 
 /* Store switch: false = site is browsable but checkout is closed (banner shows on every page).
    Set to true when you are ready to open the store for orders. */
-const STORE_OPEN = false;
+const STORE_OPEN = true;
 
 const CART_KEY = "cart";
 
