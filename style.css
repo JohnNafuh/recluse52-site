@@ -783,7 +783,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .card-img-poster { aspect-ratio: 2 / 3; }
 
 .frames-hero { display: block; }
-.frames-hero img { display: block; width: 100%; height: clamp(110px, 26vw, 200px); object-fit: cover; border-radius: var(--radius); background: var(--stone); }
+.frames-hero img { display: block; width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; border-radius: var(--radius); background: var(--stone); }
 
 .section-compact { padding-top: clamp(32px, 5vw, 48px); }
 
