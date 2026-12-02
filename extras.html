@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>RECLUSE | EXTRAS</title>
 <meta name="description" content="RECLUSE extras: wall frames and other pieces outside the clothing collection.">
-<link rel="stylesheet" href="style.css?v=25">
+<link rel="stylesheet" href="style.css?v=27">
 <style>
 .ex-hero { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; min-height: clamp(220px, 42vw, 360px); padding: clamp(24px, 5vw, 56px) clamp(18px, 4vw, 48px); border-radius: var(--radius); background: #0e0e0e; color: #ffffff; }
 .ex-hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 70% 20%, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0) 60%); }
@@ -43,6 +43,7 @@
 
 .ex-soon { margin-top: 56px; padding: 26px 18px; border: 1px dashed #bdbdba; border-radius: var(--radius); text-align: center; font-family: var(--wide); font-size: 10px; letter-spacing: 0.22em; color: var(--muted); }
 </style>
+<style>body{opacity:0;transition:opacity .35s ease}body.is-ready{opacity:1}</style>
 </head>
 
 <body>
@@ -111,5 +112,6 @@
   document.addEventListener("click", e => { if (e.target.closest("a.card, a.ledge-item")) saveY(); });
 </script>
 
+<script>(function(){function go(){document.body.classList.add("is-ready")}window.addEventListener("load",go);setTimeout(go,1500)})();</script>
 </body>
 </html>

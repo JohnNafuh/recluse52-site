@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>RECLUSE | SHOP</title>
 <meta name="description" content="Shop RECLUSE tees and sleeveless pieces. Limited drops, no restock.">
-<link rel="stylesheet" href="style.css?v=25">
+<link rel="stylesheet" href="style.css?v=27">
+<style>body{opacity:0;transition:opacity .35s ease}body.is-ready{opacity:1}</style>
 </head>
 
 <body>
@@ -49,7 +50,7 @@
 </footer>
 
 <script src="products.js?v=22"></script>
-<script src="cart.js?v=5"></script>
+<script src="cart.js?v=6"></script>
 <script>
   // fill each section with its category, in the order listed in products.js
   document.querySelectorAll("[data-category]").forEach(grid => {
@@ -78,5 +79,6 @@
   markTab();
 </script>
 
+<script>(function(){function go(){document.body.classList.add("is-ready")}window.addEventListener("load",go);setTimeout(go,1500)})();</script>
 </body>
 </html>
