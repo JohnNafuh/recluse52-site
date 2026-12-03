@@ -162,7 +162,7 @@ const PRODUCTS = {
     name: "RECLUSE SWORD VEST BLACK",
     category: "sleeveless",
     drop: "DROP 02",
-    price: 24000,
+    price: 28000,
     exclusive: true,
     railImage: "rail-sword-vest.webp",
     images: ["studio-sword-vest.jpeg"],
@@ -175,7 +175,7 @@ const PRODUCTS = {
     name: "RECLUSE SWORD VEST WHITE",
     category: "sleeveless",
     drop: "DROP 02",
-    price: 24000,
+    price: 28000,
     images: ["studio-sword-vest-white-2.jpeg"],
     colors: [],
     sizes: ["S", "M", "L", "XL"],
@@ -293,6 +293,42 @@ const PRODUCTS = {
     colors: [],
     sizes: ["16 x 24 in"],
     desc: "16 x 24 in wall frame featuring the VIBE TILL THY KINGDOM COME album cover design."
+  },
+
+  "dream-frame": {
+    name: "DREAM FRAME",
+    category: "frames",
+    drop: "FRAMES",
+    price: 20000,
+    oldPrice: 23000,
+    images: ["frame-dream.jpeg"],
+    colors: [],
+    sizes: ["16 x 24 in"],
+    desc: "16 x 24 in wall frame. Dare to dream. Choose to believe. (敢于梦想，选择相信。)"
+  },
+
+  "achieve-frame": {
+    name: "ACHIEVE FRAME",
+    category: "frames",
+    drop: "FRAMES",
+    price: 20000,
+    oldPrice: 23000,
+    images: ["frame-achieve.jpeg"],
+    colors: [],
+    sizes: ["16 x 24 in"],
+    desc: "16 x 24 in wall frame. Turn ambition into reality. (野心を現実に変える)"
+  },
+
+  "build-frame": {
+    name: "BUILD FRAME",
+    category: "frames",
+    drop: "FRAMES",
+    price: 20000,
+    oldPrice: 23000,
+    images: ["frame-build.jpeg"],
+    colors: [],
+    sizes: ["16 x 24 in"],
+    desc: "16 x 24 in wall frame. Shape your own future. (塑造属于你自己的未来)"
   }
 };
 
