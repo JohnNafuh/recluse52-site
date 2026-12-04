@@ -162,7 +162,7 @@ const PRODUCTS = {
     name: "RECLUSE SWORD VEST BLACK",
     category: "sleeveless",
     drop: "DROP 02",
-    price: 28000,
+    price: 24000,
     exclusive: true,
     railImage: "rail-sword-vest.webp",
     images: ["studio-sword-vest.jpeg"],
@@ -175,7 +175,7 @@ const PRODUCTS = {
     name: "RECLUSE SWORD VEST WHITE",
     category: "sleeveless",
     drop: "DROP 02",
-    price: 28000,
+    price: 24000,
     images: ["studio-sword-vest-white-2.jpeg"],
     colors: [],
     sizes: ["S", "M", "L", "XL"],
@@ -329,6 +329,31 @@ const PRODUCTS = {
     colors: [],
     sizes: ["16 x 24 in"],
     desc: "16 x 24 in wall frame. Shape your own future. (塑造属于你自己的未来)"
+  },
+
+  "stadium-frame": {
+    name: "STADIUM FRAME",
+    category: "frames",
+    drop: "FRAMES",
+    price: 20000,
+    oldPrice: 23000,
+    aspect: "28 / 20",
+    images: ["frame-stadium.jpeg"],
+    colors: [],
+    sizes: ["28 x 20 in"],
+    desc: "28 x 20 in wall frame. A stadium crowd in full voice."
+  },
+
+  "tia-washed": {
+    name: "TIA WASHED TEE",
+    category: "tees",
+    drop: "DROP 03",
+    price: 30000,
+    tag: "NEW",
+    images: ["studio-tia-front.jpeg", "studio-tia-back.jpeg"],
+    colors: [],
+    sizes: ["S", "M", "L", "XL"],
+    desc: "Washed charcoal tee. Small rosary on the front, TRUST IN ALLAH with rosary artwork across the back."
   }
 };
 
@@ -373,7 +398,7 @@ function productCard(p) {
         <span class="card-price">${priceHtml(p)}</span>
       </div>`;
   if (isFrame) {
-    const img = `<img class="card-img card-img-poster" src="${p.images[0]}" alt="${p.name}" loading="lazy" onload="markLight(this)">`;
+    const img = `<img class="card-img card-img-poster" style="${p.aspect ? 'aspect-ratio:' + p.aspect : ''}" src="${p.images[0]}" alt="${p.name}" loading="lazy" onload="markLight(this)">`;
     return `
     <a class="card" href="product.html?id=${p.id}">
       <span class="frame">${img}</span>${meta}
