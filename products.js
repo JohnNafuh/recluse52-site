@@ -331,19 +331,6 @@ const PRODUCTS = {
     desc: "16 x 24 in wall frame. Shape your own future. (塑造属于你自己的未来)"
   },
 
-  "stadium-frame": {
-    name: "STADIUM FRAME",
-    category: "frames",
-    drop: "FRAMES",
-    price: 20000,
-    oldPrice: 23000,
-    aspect: "28 / 20",
-    images: ["frame-stadium.jpeg"],
-    colors: [],
-    sizes: ["28 x 20 in"],
-    desc: "28 x 20 in wall frame. A stadium crowd in full voice."
-  },
-
   "tia-washed": {
     name: "TIA WASHED TEE",
     category: "tees",
